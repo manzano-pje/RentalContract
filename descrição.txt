@@ -1,0 +1,25 @@
+Projeto para a administração de imóveis de forma descentralizada.
+Principais funcionalidades:
+
+* Conexão obrigatória via MetaMask/WalletConnect
+* Suporte às redes Sepolia (testnet) e Mainnet
+* Estado de conexão persistente
+* Feedback visual de status da carteira
+
+
+🏘️ Para Proprietários
+✅ Cadastrar Imóveis: Título, Descrição, Imagem, Diária, Dias disponíveis para locação
+✅ Gerenciar Propriedades: Visualizar imóveis cadastrados
+✅ Histórico de Aluguéis: Ver quem alugou e quando
+✅ Recebimento Automático: 98% do valor vai direto para o proprietário
+
+🔍 Para Inquilinos
+✅ Explorar Imóveis: Listagem com 
+✅ Aluguel Seguro: Cálculo automático de custos
+✅ Preview de Taxas: Transparência total dos valores
+
+⚡ Funcionalidades Automáticas
+✅ Taxa da Plataforma: 2% deduzidos automaticamente
+✅ Validações: Proprietário não pode alugar próprio imóvel
+✅ Gestão de Disponibilidade: Imóveis ficam indisponíveis após aluguel
+✅ Devolução de Troco: ETH excedente retornado automaticamente
